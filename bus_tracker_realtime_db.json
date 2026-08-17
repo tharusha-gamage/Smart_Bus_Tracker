@@ -1,0 +1,28 @@
+{
+  "busTracker": {
+    "bus01": {
+      "latitude": 6.927079,
+      "longitude": 79.861244,
+      "speed": 34.5,
+      "satellites": 8,
+      "online": true,
+      "timestamp": 1723810000
+    },
+    "bus02": {
+      "latitude": 6.901608,
+      "longitude": 79.853317,
+      "speed": 18.2,
+      "satellites": 7,
+      "online": true,
+      "timestamp": 1723810050
+    },
+    "bus03": {
+      "latitude": 6.864908,
+      "longitude": 79.899678,
+      "speed": 0.0,
+      "satellites": 5,
+      "online": false,
+      "timestamp": 1723805000
+    }
+  }
+}

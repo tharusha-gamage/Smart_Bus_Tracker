@@ -1,0 +1,83 @@
+{
+  "project_info": {
+    "project_number": "953809598482",
+    "firebase_url": "https://bus-tracking-system-d1ea9-default-rtdb.firebaseio.com",
+    "project_id": "bus-tracking-system-d1ea9",
+    "storage_bucket": "bus-tracking-system-d1ea9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:953809598482:android:83cc653952b7735374c0cb",
+        "android_client_info": {
+          "package_name": "com.example.bus_tracker"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "953809598482-vrv8oo77iaaad82h80q74ppe88pq56n0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCvXOu0PCqNCq7kYUvoGzn1zAWR4RfUxkk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "953809598482-vrv8oo77iaaad82h80q74ppe88pq56n0.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "953809598482-0g633selcc2ttr8jjcnh0ldghsvb3po7.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.busTracker"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:953809598482:android:5ec43d0efd7c8e5174c0cb",
+        "android_client_info": {
+          "package_name": "com.example.bustracker"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "953809598482-vrv8oo77iaaad82h80q74ppe88pq56n0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCvXOu0PCqNCq7kYUvoGzn1zAWR4RfUxkk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "953809598482-vrv8oo77iaaad82h80q74ppe88pq56n0.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "953809598482-0g633selcc2ttr8jjcnh0ldghsvb3po7.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.busTracker"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
